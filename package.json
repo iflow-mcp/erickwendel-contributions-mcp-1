@@ -1,8 +1,11 @@
 {
-  "name": "tml-graphql-service",
+  "name": "@iflow-mcp/erickwendel-contributions-mcp",
   "version": "1.0.0",
-  "description": "A service that provides access to TML GraphQL API data",
+  "description": "A Model Context Protocol (MCP) server that provides tools to query Erick Wendel's contributions across different platforms",
   "main": "src/index.ts",
+  "bin": {
+    "erickwendel-contributions-mcp": "./src/index.ts"
+  },
   "type": "module",
   "engines": {
     "node": ">=20.0.0"
